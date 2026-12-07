@@ -30,6 +30,7 @@ _styles: |
 
 <div id="publications" class="publications">
 <ol reversed>
+  <li><b>Lampe RH</b>, Wood-Rocca SM, and AE Allen. (in press) Phytoplankton community responses to environmental change in the California Current Ecosystem. <i>BioScience</i>.</li>
   <li>James CC, Hou L, <b>Lampe RH</b>, Barbeau KA, Barton AD, Stukel MR, and AE Allen. (in press) Contrasting relationships between plankton diversity and productivity in a coastal upwelling ecosystem. <i>BioScience</i>.</li>
   <li>Zoumplis A, F&#252;ssy Z, Kaul D, Schulte N, Zheng H, <b>Lampe RH</b>, Brykla K, Venepally P, Mikucki JA, McKnight DM, and AE Allen. (2026) <a href="https://doi.org/10.1038/s41561-026-02054-6">Molecular evidence for a relict marine community in an Antarctic Dry Valleys subglacial brine fed system</a>. <i>Nature Geoscience</i> 19, 1105-1114.</li>
   <li>Patin NV, Jacobson EK, Gold Z, Van Cise AM, Dinasquet J, Ellman B, <b>Lampe RH</b>, Schulberg A, Bowlin N, Freedman R, Satterthwaite E, Allen AE, and BX Semmens. (2026) <a href="https://doi.org/10.1111/2041-210x.70370">Maximizing eDNA detections of rare marine organisms: a case study of a delphinid species</a>. <i>Methods in Ecology and Evolution</i> 17, 3321-3338.</li>
@@ -65,7 +66,6 @@ _styles: |
 
 <h4>In Review &amp; Revision</h4>
 <ul>
-  <li><b>Lampe RH</b>, Wood-Rocca SM, and AE Allen. (in revision) Phytoplankton community responses to environmental change in the California Current Ecosystem.</li>
   <li><b>Lampe RH</b>, Rao D, Kell RM, Chmiel RJ, Schanke NL, Kim SY, Lees LE, Bolinesi F, Mangoni O, Casotti R, Balestra C, Zheng H, Moran DM, Allen AE, McIlvin MR, DiTullio GR, and MA Saito. (in review) Primary vitamin B<sub>12</sub> limitation and widespread stress in Antarctic phytoplankton. Preprint: <a href="https://doi.org/10.64898/2026.11.05.764676">https://doi.org/10.64898/2026.11.05.764676</a></li>
   <li>de Souza A, Gu S, Kranz SA, Rose J, <b>Lampe RH</b>, Io KH, Deng L, Allen AE, Liu H, Follett C, Landry MR, and N Cassar. (in revision) Coastal hotspots of biological nitrogen fixation in an undersampled region of the eastern Indian Ocean.</li>
   <li>Steck V, <b>Lampe RH</b>, F&#252;ssy Z, Bhakta S, Marrufo KC, Adams JC, Sachdev E, Forsch KO, Barbeau KA, Allen AE, and JM Diaz. (in revision) Atypical phosphatases drive dissolved organic phosphorus utilization by phosphorus-stressed phytoplankton in the California Current Ecosystem. Preprint: <a href="https://doi.org/10.1101/2025.04.09.648040">https://doi.org/10.1101/2025.04.09.648040</a></li>
